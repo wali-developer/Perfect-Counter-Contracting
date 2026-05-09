@@ -1,10 +1,10 @@
 /** @type {import('next').NextConfig} */
-const nextTranslate = require('next-translate');
+const nextTranslate = require('next-translate')
 const nextConfig = {
-  reactStrictMode: false,
-  eslint: {
-    ignoreDuringBuilds: true,
-  },
+    reactStrictMode: false,
+    eslint: {
+        ignoreDuringBuilds: true
+    }
 }
 
-module.exports = nextTranslate({ nextConfig })
+module.exports = nextTranslate(nextConfig)
