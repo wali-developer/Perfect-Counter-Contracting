@@ -89,7 +89,7 @@ const Footer = ({ t }) => {
                             </svg>
                             <div className=''>
                                 <p className='text-gray-200 text-sm sm:text-[15px]'>+966 59 428 6920 </p>
-                                <p className='text-gray-200 text-sm sm:text-[15px]'>+966 59 079 2026 </p>
+                                <p className='text-gray-200 text-sm sm:text-[15px]'>+966 57 582 8794 </p>
                                 <p className='text-gray-200 text-sm sm:text-[15px]'>+966 55 151 4679 </p>
                             </div>
                             {/* <span className="text-gray-200">+966 59 079 2026</span> */}
