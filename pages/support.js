@@ -35,7 +35,6 @@ const Support = () => {
             <Head>
                 <title>{t('title')}</title>
                 <meta name="viewport" content="width=device-width, initial-scale=1" />
-                <link rel="icon" href="/favicon.ico" />
             </Head>
             <Layout>
                 <div className='w-full px-5 lg:px-0'>

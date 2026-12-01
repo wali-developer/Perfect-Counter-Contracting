@@ -36,7 +36,7 @@ export const services = () => {
 //     {
 //         id: 1,
 //         title: "Electronics equipments",
-//         desc: "High-quality electronics equipments from Perfect Counter Contracting for a range of applications. Our products offer durability and reliability, making them ideal for use in a variety of industries.",
+//         desc: "High-quality electronics equipments from Perfect Counter Company for a range of applications. Our products offer durability and reliability, making them ideal for use in a variety of industries.",
 //         img: "/img/service1.png"
 //     },
 //     {
@@ -141,37 +141,37 @@ export const products = [
   {
     id: "14",
     title: "radio",
-    desc: "Stay connected with two-way radios from Perfect Counter Contracting. Our high-quality products offer long range, clear audio, and user-friendly controls. Contact us to learn more.",
+    desc: "Stay connected with two-way radios from Perfect Counter Company. Our high-quality products offer long range, clear audio, and user-friendly controls. Contact us to learn more.",
     img: "/img/walki_talki.jpg",
   },
   {
     id: "15",
     title: "PCB circuit",
-    desc: "High-quality PCB circuits from Perfect Counter Contracting for a range of applications. Our products offer durability and reliability, making them ideal for use in a variety of industries.",
+    desc: "High-quality PCB circuits from Perfect Counter Company for a range of applications. Our products offer durability and reliability, making them ideal for use in a variety of industries.",
     img: "/img/pcb-circuit.jpg",
   },
   {
     id: "16",
     title: "Mitsubishi drive",
-    desc: "Superior performance with Mitsubishi drives from Perfect Counter Contracting. Our high-quality products offer control and energy efficiency for a range of applications. Contact us to get understand more about this.",
+    desc: "Superior performance with Mitsubishi drives from Perfect Counter Company. Our high-quality products offer control and energy efficiency for a range of applications. Contact us to get understand more about this.",
     img: "/img/mitsubishi.jpg",
   },
   {
     id: "17",
     title: "Siemens drive",
-    desc: "Get the best in control and energy efficiency with Siemens drives from Perfect Counter Contracting. Our high-quality products are known for their advanced technology and reliability, and are suitable for use in a variety of applications.",
+    desc: "Get the best in control and energy efficiency with Siemens drives from Perfect Counter Company. Our high-quality products are known for their advanced technology and reliability, and are suitable for use in a variety of applications.",
     img: "/img/siemens.jpg",
   },
   {
     id: "18",
     title: "temperature cards ",
-    desc: "Ensure the right temperature for your business with temperature cards from Perfect Counter Contracting. Contact us to learn more and see how our cards can help you maintain comfort and safety for your employees and customers.",
+    desc: "Ensure the right temperature for your business with temperature cards from Perfect Counter Company. Contact us to learn more and see how our cards can help you maintain comfort and safety for your employees and customers.",
     img: "/img/temprature-card.jpg",
   },
   {
     id: "19",
     title: "solar equipment",
-    desc: "Sustainable solar energy solutions from Perfect Counter Contracting. Our high-quality products offer efficiency, durability, and a range of benefits. Contact us to learn more and see how our equipment can benefit your business",
+    desc: "Sustainable solar energy solutions from Perfect Counter Company. Our high-quality products offer efficiency, durability, and a range of benefits. Contact us to learn more and see how our equipment can benefit your business",
     img: "/img/solar-equipment.jpg",
   },
   {

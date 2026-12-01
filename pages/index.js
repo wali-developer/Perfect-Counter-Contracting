@@ -109,7 +109,6 @@ export default function Home() {
       <Head>
         <title>{t("title")}</title>
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <link rel="icon" href="/favicon.svg" />
       </Head>
       <Layout>
         <section className="w-full h-[333px] sm:h-[555px] bg-transparent">

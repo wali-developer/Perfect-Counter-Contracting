@@ -77,9 +77,9 @@ const Navbar = ({ t }) => {
                 className={`w-full h-[100px] bg-white boxShadow transition-all duration-300 ease-in-out px-5 sm:py-2 sm:px-0 ${scroll == true ? 'fixed top-0 inset-x-0 z-[999]' : 'static'}`}
             >
                 <div className='w-full sm:w-[90%] h-full sm:mx-auto flex justify-between items-center relative'>
-                    <div className='w-[60px] md:w-[80px]'>
+                    <div className='w-[170px] md:w-[220px]'>
                         <Link href='/'>
-                            <img src='/img/LogoOrange.svg' alt='' className='w-full h-full object-contain' />
+                            <img src='/img/logo-pcc.png' alt='Perfect Counter Company' className='w-full h-full object-contain' />
                         </Link>
                     </div>
                     <div className='flex gap-x-5 items-center'>
@@ -151,9 +151,9 @@ const Navbar = ({ t }) => {
                           }
                 }
             >
-                <div className='w-[60px] md:w-[80px] '>
+                <div className='w-[170px] md:w-[220px]'>
                     <Link href='/'>
-                        <img src='/img/LogoOrange.svg' alt='Logo' className='w-full h-full' />
+                        <img src='/img/logo-pcc.png' alt='Perfect Counter Company' className='w-full h-full object-contain' />
                     </Link>
                 </div>
                 <ul className='list-none'>

@@ -8,9 +8,9 @@ const Footer = ({ t }) => {
         <section className='bg-primary w-full py-16 px-5 md:px-10 lg:px-0'>
             <div className='w-full md:w-[90%] md:mx-auto flex flex-wrap gap-y-8 gap-x-20'>
                 <div className='md:flex-1 w-full sm:1/2'>
-                    <div className={`w-[120px]  ${language == 'en' ? 'mr-auto' : 'ml-auto'}`}>
+                    <div className={`w-[240px] ${language == 'en' ? 'mr-auto' : 'ml-auto'}`}>
                         <Link href='/'>
-                            <img src='/img/LogoOrange.svg' alt='' className='w-full h-full' />
+                            <img src='/img/logo-pcc-white.png' alt='Perfect Counter Company' className='w-full h-auto' />
                         </Link>
                     </div>
                     <p
